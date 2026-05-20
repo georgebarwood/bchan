@@ -1,0 +1,16 @@
+[package]
+name = "bchan"
+version = "1.0.0"
+edition = "2024"
+authors = ["George Barwood"]
+description = "A buffered channel similar to std::sync::mpsc::channel, but faster."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/georgebarwood/bchan"
+
+include = ["/src"]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]
+
+[dev-dependencies]
+bufchan = "0.1.0"
